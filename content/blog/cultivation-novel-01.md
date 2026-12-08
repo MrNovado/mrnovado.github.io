@@ -1,5 +1,5 @@
 +++
-title = '☆☆☆☆☆ Sky Pride by Warby Picus'
+title = '★★★★★ Sky Pride by Warby Picus'
 date = 2026-12-08T16:54:34.949Z
 description = 'Очень крутая культивационная новелла западного автора, dual-cultivation, огромное кол-во културно-исторических отсылок, крайне быстрая и не провисает.'
 tags = ["novel"]
