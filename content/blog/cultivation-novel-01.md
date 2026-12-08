@@ -6,7 +6,7 @@ tags = ["novel"]
 categories = ["hobby"]
 +++
 
-# ☆☆☆☆☆ Sky Pride by Warby Picus
+# ★★★★★ Sky Pride by Warby Picus
 
 Нашел на RR: https://www.royalroad.com/fiction/107917/sky-pride.
 

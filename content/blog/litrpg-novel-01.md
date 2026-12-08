@@ -6,6 +6,8 @@ tags = ["novel"]
 categories = ["hobby"]
 +++
 
+# ★★★★☆ Mother of Learning by Domagoj nobody103 Kurmaić
+
 RR https://www.royalroad.com/fiction/21220/mother-of-learning.
 
 <img src="https://www.royalroadcdn.com/public/covers-large/21220-mother-of-learning.webp?time=1637247458" />
